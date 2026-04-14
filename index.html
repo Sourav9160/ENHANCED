@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maths by Sourav - Class 1 to 10</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1>🧮 Math Master</h1>
+            <p>Select your class level to start the quiz!</p>
+        </header>
+
+        <!-- Level Selection Screen -->
+        <div id="start-screen" class="screen active">
+            <div class="level-grid">
+                <button class="level-btn" onclick="startQuiz(1)">Class 1-2</button>
+                <button class="level-btn" onclick="startQuiz(3)">Class 3-4</button>
+                <button class="level-btn" onclick="startQuiz(5)">Class 5-6</button>
+                <button class="level-btn" onclick="startQuiz(7)">Class 7-8</button>
+                <button class="level-btn" onclick="startQuiz(9)">Class 9-10</button>
+            </div>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="screen">
+            <div class="quiz-header">
+                <span id="level-display">Level: Class 9</span>
+                <span id="timer">Time: 00:30</span>
+                <span id="score-display">Score: 0</span>
+            </div>
+            
+            <div class="question-box">
+                <h2 id="question-text">What is 2 + 2?</h2>
+            </div>
+
+            <div class="options-grid" id="options-container">
+                <!-- Options will be generated here by JS -->
+            </div>
+
+            <button id="next-btn" class="action-btn" style="display: none;" onclick="nextQuestion()">Next Question</button>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="screen">
+            <h2>Quiz Completed!</h2>
+            <p>Your Score: <span id="final-score">0</span> / 10</p>
+            <p id="feedback-text">Great Job!</p>
+            <button class="action-btn" onclick="location.reload()">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
